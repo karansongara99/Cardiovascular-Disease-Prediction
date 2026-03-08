@@ -51,8 +51,8 @@ The dataset consists of 70,000 patient records with 11 features and 1 target var
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/Gaurav1665/ML---Cardiovascular-Disease-Prediction-Model
-cd ML---Cardiovascular-Disease-Model
+git clone https://github.com/karansongara99/Cardiovascular-Disease-Prediction
+cd Cardiovascular-Disease-Prediction
 ```
 
 ### 2. Install dependencies
